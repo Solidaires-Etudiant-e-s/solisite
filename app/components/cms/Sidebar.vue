@@ -26,7 +26,13 @@ const emit = defineEmits<{
   >
     <template #header>
       <h2 class="text-xl font-bold">
-        Gestion Solisite
+        <NuxtLink
+          key="site-title-link"
+          to="/"
+          class="min-w-0 text-xl font-bold font-serif sm:text-2xl"
+        >
+          Gestion Solisite
+        </NuxtLink>
       </h2>
     </template>
 

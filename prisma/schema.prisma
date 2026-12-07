@@ -38,6 +38,19 @@ model Article {
   @@map("articles")
 }
 
+model Journal {
+  id          Int    @id @default(autoincrement())
+  slug        String @unique @db.VarChar(191)
+  title       String @db.VarChar(255)
+  excerpt     String @db.Text
+  content     String @db.LongText
+  coverImage  String @default("/hero.jpg") @map("cover_image") @db.VarChar(512)
+  publishedAt String @map("published_at") @db.VarChar(64)
+  updatedAt   String @map("updated_at") @db.VarChar(64)
+
+  @@map("journals")
+}
+
 model Tag {
   id    Int         @id @default(autoincrement())
   name  String      @db.VarChar(255)

@@ -8,6 +8,7 @@ pkgs.mkShell {
     pkgs.bun
     pkgs.nodejs_24
     pkgs.openssl.dev
+    pkgs.node-gyp
   ];
 
   shellHook = ''
