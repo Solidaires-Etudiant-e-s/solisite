@@ -4,6 +4,7 @@ import { toLinkTarget } from '~/utils/cmsUi'
 import { formatSyndicatDisplayName, getPrimarySyndicatAddress, resolveSyndicatAddresses } from '~~/lib/cms'
 import * as maplibregl from 'maplibre-gl'
 import 'maplibre-gl/dist/maplibre-gl.css'
+import workerUrl from 'maplibre-gl/dist/maplibre-gl-worker.mjs?worker&url'
 
 const BASE = 'https://raw.githubusercontent.com/gregoiredavid/france-geojson/master/'
 
@@ -280,6 +281,7 @@ function openActivePopup() {
 watch(mapContainer, (container) => {
   if (!container || map) return
 
+  maplibregl.setWorkerUrl(workerUrl)
   const instance = new maplibregl.Map({
     container,
     style: {
