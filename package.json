@@ -23,7 +23,7 @@
     "@iconify-json/simple-icons": "^1.2.106",
     "@nuxt/fonts": "^1.2.2",
     "@nuxt/image": "^2.2.1",
-    "@nuxt/ui": "^4.13.1",
+    "@nuxt/ui": "^4.8.2",
     "@nuxtjs/robots": "^7.1.0",
     "@nuxtjs/sitemap": "^9.3.0",
     "@prisma/adapter-mariadb": "7.5.0",
