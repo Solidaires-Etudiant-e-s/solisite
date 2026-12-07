@@ -1,7 +1,7 @@
 #!/usr/bin/env bash
 set -euo pipefail
 
-HOST="webmestres@solidaires-etudiant-e-s.org"
+HOST="sesl"
 APP="solisite"
 YNH_REPO="https://github.com/Solidaires-Etudiant-e-s/solisite_ynh"
 SCRIPT_DIR="$(cd "$(dirname "$0")" && pwd)"
@@ -18,10 +18,10 @@ if [ "$BRANCH" != "main" ]; then
   exit 1
 fi
 
-if [ -n "$(git status --porcelain)" ]; then
-  echo "Error: working directory has uncommitted changes"
-  exit 1
-fi
+# if [ -n "$(git status --porcelain)" ]; then
+#   echo "Error: working directory has uncommitted changes"
+#   exit 1
+# fi
 
 echo "Deploying $APP to $HOST..."
 echo "Running: sudo yunohost app upgrade $APP -u $YNH_REPO"

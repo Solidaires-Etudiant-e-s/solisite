@@ -23,7 +23,7 @@
     "@iconify-json/simple-icons": "^1.2.106",
     "@nuxt/fonts": "^1.2.2",
     "@nuxt/image": "^2.2.1",
-    "@nuxt/ui": "^4.8.2",
+    "@nuxt/ui": "^4.13.1",
     "@nuxtjs/robots": "^7.1.0",
     "@nuxtjs/sitemap": "^9.3.0",
     "@prisma/adapter-mariadb": "7.5.0",
@@ -52,5 +52,10 @@
     "typescript": "^7.0.2",
     "vue-tsc": "^3.4.1"
   },
-  "packageManager": "npm@10.9.4"
+  "packageManager": "npm@10.9.4",
+  "allowScripts": {
+    "esbuild@0.28.2": true,
+    "prisma@7.5.0": true,
+    "@prisma/engines@7.5.0": true
+  }
 }
